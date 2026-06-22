@@ -32,7 +32,10 @@ export default function Login() {
     setUser(user as never);
     router.replace(`/dashboard/${user.role}` as never);
   }
+ 
 
+
+  
   return (
     <ScrollView className="flex-1 bg-bg" contentContainerStyle={{ flexGrow: 1, justifyContent: "center" }}>
       <View className="px-6">
